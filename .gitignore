@@ -1,0 +1,17 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local vector database
+chroma_langchain_db/
+
+# OS/editor files
+.DS_Store
+.vscode/
